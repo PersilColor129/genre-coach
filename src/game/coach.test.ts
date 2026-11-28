@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import { dnb } from '../data/dnb'
 import { techno } from '../data/techno'
+import { psytrance } from '../data/psytrance'
 import { gameReducer, isGameOver, isRoundOver, newCoachGame, type GameState } from './gameReducer'
 import { drawStageQuestion, type Question } from './questions'
 import { LIVES, ROUND_QUESTIONS, nextStage } from './rules'
@@ -120,7 +121,7 @@ describe('drawStageQuestion', () => {
   })
 })
 
-describe.each([dnb, techno])('$title data', (family) => {
+describe.each([dnb, techno, psytrance])('$title data', (family) => {
   const levels = family.levels!
   const knowledge = family.knowledge!
 

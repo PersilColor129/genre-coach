@@ -6,6 +6,23 @@ Was wann passiert ist – nach Tagen, neueste oben. Details zu Plänen und Entsc
 
 ---
 
+## 28.11.2026 – Hörcheck Psytrance
+
+**Gemacht**
+- **Psytrance-Hörcheck ausgewertet** (127 Tracks): 89 passen, 5 neue Startzeiten, 33 raus (davon 3 „offen“ mit Notiz „zu viel Intro“). 19 der 30 Ersatz-Kandidaten bleiben. Jetzt 94 Tracks in 14 Subgenres.
+- Die Beat-Messung hat Intros mit Kick, aber ohne volles Schlagzeug, teils als „Beat“ gewertet – das Ohr bleibt nötig.
+
+- Beat-Messung verschärft: zählt nur, wenn auch Hi-Hats/Snare und eine Bassline zu hören sind (nicht nur die Kick). Erkennt 3 von 4 der „zu viel Intro“-Fälle, ohne gute Tracks zu verwerfen.
+- **12 neue Kandidaten** für die dünnen Subgenres: Tribal 6 (Juno Reactor, Hilight Tribe, Space Hypnose), Full-on 4 (Sonic Species, GMS), Psychill 2 (Kalya Scintilla, Shpongle). Insgesamt jetzt ca. 211 MB geladen.
+- **Zweiter Hörcheck** (12 Kandidaten): Tribal +6 (jetzt 8), Full-on +4 (jetzt 8), Psychill 0 von 2 (beide raus). Jetzt 104 Tracks in 14 Subgenres.
+
+**Offen**
+- **8 neue Psychill-Kandidaten** im Hörcheck (Bluetech, Kaya Project, Desert Dwellers, Entheogenic, Kalya Scintilla, Androcell). Bei Psychill sagt die Beat-Messung wenig – sie sucht nur die rhythmischste Stelle.
+- **Dritter Hörcheck** (8 Psychill-Kandidaten): 7 bleiben (2 mit Start ab Sekunde 18), 1 raus. Psychill jetzt 10 Tracks. **Psytrance: 111 Tracks, jedes Subgenre hat mindestens 6** – Hörcheck abgeschlossen.
+- **Steckbriefe freigegeben** (Philipp, 28.11.), ebenso Hör-Merkmale, Tipps, Verwechslungspaare und 15 Wissensfragen.
+- **Level-Modus für Psytrance eingebaut** (wie DnB und Techno): 6 Level, Psytrance/Psychedelic/Raw Trance/Hypnotic Psy raus → 14 Subgenres, 111 Tracks mit geprüften Startsekunden. Hör-Merkmal, Tipp und Verwechslungspaare für alle (DE/EN), 15 Wissensfragen (ab Level 4, Nitzhonot/Offbeat ab Level 5). Startbildschirm: „14 Subgenres“. Die Datentests prüfen jetzt alle drei Spiele.
+- Steckbrief-Antworten der zwei Prüfer.
+
 ## 26.11.2026 – Level-Plan für Psytrance
 
 **Gemacht**
@@ -13,12 +30,15 @@ Was wann passiert ist – nach Tagen, neueste oben. Details zu Plänen und Entsc
 - Steckbriefe für die 14 Subgenres geschrieben (`docs/fragenkatalog-psytrance.md`, Branch `psytrance-levels`), noch nicht geprüft.
 - **Prüfseiten für zwei Psytrance-Kenner** (`public/pruefen/psy-a.html` und `psy-b.html`): alle 14 Steckbriefe mit „stimmt / stimmt nicht / weiß nicht“ und Kommentar, ohne Konto nutzbar. Antworten bleiben im Browser gespeichert (Pause möglich), am Ende „Antworten kopieren“ und per Nachricht zurückschicken. Nicht im Spiel verlinkt, nicht im Offline-Cache der App.
 
+- **Beat-Messung für Psytrance:** Ein Skript (außerhalb des Projekts) misst in jeder 30-Sekunden-Vorschau, wo ein durchgehender Beat läuft, und schlägt die Startsekunde vor. Test an Progressive Psy: alle 9 Einschätzungen bestätigt. Danach alle 127 Tracks gemessen (ca. 181 MB geladen): 84 mit klarem Beat bekommen ihre Startsekunde, 30 ohne Beat im Ausschnitt fliegen raus und werden durch 30 neue Kandidaten mit Beat ersetzt (Branch `psy-hoercheck`, noch nicht committet). Tribal und Psychill bewusst nicht ersetzt – dort selbst anhören.
+
 **Entschieden**
 - **14 statt 18 Subgenres:** Psytrance und Psychedelic fliegen raus (Oberbegriffe ohne eigenes Erkennungsmerkmal), ebenso Raw Trance (Beatport-Kategorie aus dem Trance-Bereich) und Hypnotic Psy (noch kein eigenes Subgenre). Wird erst mit dem Level-Modus umgesetzt.
 - Level-Aufteilung: 1 = Psychill, Goa Trance, Full-on, Dark Psy · 2 = + Progressive Psy, Hi-Tech, Psy-Techno · 3 = + Forest Psy, Night Full-on, Tribal · 4 = + Psycore, Suomi · 5 = + Nitzhonot, Offbeat · 6 = Meister (nur ähnliche Paare).
 
 **Offen**
-- Steckbriefe prüfen, danach Hör-Merkmale, Tipps, Verwechslungspaare und 15 Wissensfragen, dann Hörcheck (alle Tracks ohne Startsekunde), dann einbauen.
+- Psytrance-Hörcheck (127 Tracks, davon 30 Kandidaten) – Philipp macht ab 27.11. weiter.
+- Steckbriefe prüfen lassen (zwei Prüfseiten verschickt), danach Hör-Merkmale, Tipps, Verwechslungspaare und 15 Wissensfragen, dann Hörcheck (alle Tracks ohne Startsekunde), dann einbauen.
 - Pfeile beim Namen tauschen, Streak raus (Entscheidung zur Bestenliste offen).
 
 ## 17.11.2026 – Hörcheck Techno
