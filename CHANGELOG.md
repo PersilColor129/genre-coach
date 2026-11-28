@@ -6,27 +6,24 @@ Was wann passiert ist – nach Tagen, neueste oben. Details zu Plänen und Entsc
 
 ---
 
-## 28.11.2026 – Hörcheck Psytrance
+## 28.11.2026 – Psytrance-Level live
 
 **Gemacht**
-- **Psytrance-Level live** (PR #6).
+- **Psytrance-Hörcheck ausgewertet** (127 Tracks): 89 passen, 5 neue Startzeiten, 33 raus (davon 3 „offen“ mit Notiz „zu viel Intro“). 19 der 30 Ersatz-Kandidaten bleiben → 94 Tracks.
+- Beat-Messung verschärft: zählt nur, wenn auch Hi-Hats/Snare und eine Bassline zu hören sind (nicht nur die Kick). Vorher wurden Intros mit Kick, aber ohne volles Schlagzeug, teils als „Beat“ gewertet. Jetzt erkennt sie 3 von 4 dieser Fälle, ohne gute Tracks zu verwerfen.
+- **Zweite Runde** (12 Kandidaten, ca. 211 MB geladen insgesamt): Tribal +6 (jetzt 8), Full-on +4 (jetzt 8), Psychill 0 von 2.
+- **Dritte Runde** (8 Psychill-Kandidaten: Bluetech, Kaya Project, Desert Dwellers, Entheogenic, Kalya Scintilla, Androcell): 7 bleiben → Psychill 10 Tracks. Bei Psychill sagt die Beat-Messung wenig – sie sucht nur die rhythmischste Stelle.
+- **Hörcheck abgeschlossen:** 111 Tracks, jedes Subgenre hat mindestens 6.
+- **Steckbriefe freigegeben** (Philipp), ebenso Hör-Merkmale, Tipps, Verwechslungspaare und 15 Wissensfragen.
+- **Level-Modus für Psytrance eingebaut** (wie DnB und Techno): 6 Level, Psytrance/Psychedelic/Raw Trance/Hypnotic Psy raus → 14 Subgenres. Hör-Merkmal, Tipp und Verwechslungspaare für alle (DE/EN), 15 Wissensfragen (ab Level 4, Nitzhonot/Offbeat ab Level 5). Startbildschirm: „14 Subgenres“. Die Datentests prüfen jetzt alle drei Spiele.
+- **Psytrance-Level live** (PR #6) – jetzt haben alle drei Spiele den Level-Modus.
 - Namenseingabe in der Bestenliste: Pfeil nach oben geht jetzt einen Buchstaben weiter (A → B), nach unten zurück – auf dem Bildschirm und mit den Pfeiltasten.
-- **Psytrance-Hörcheck ausgewertet** (127 Tracks): 89 passen, 5 neue Startzeiten, 33 raus (davon 3 „offen“ mit Notiz „zu viel Intro“). 19 der 30 Ersatz-Kandidaten bleiben. Jetzt 94 Tracks in 14 Subgenres.
-- Die Beat-Messung hat Intros mit Kick, aber ohne volles Schlagzeug, teils als „Beat“ gewertet – das Ohr bleibt nötig.
-
-- Beat-Messung verschärft: zählt nur, wenn auch Hi-Hats/Snare und eine Bassline zu hören sind (nicht nur die Kick). Erkennt 3 von 4 der „zu viel Intro“-Fälle, ohne gute Tracks zu verwerfen.
-- **12 neue Kandidaten** für die dünnen Subgenres: Tribal 6 (Juno Reactor, Hilight Tribe, Space Hypnose), Full-on 4 (Sonic Species, GMS), Psychill 2 (Kalya Scintilla, Shpongle). Insgesamt jetzt ca. 211 MB geladen.
-- **Zweiter Hörcheck** (12 Kandidaten): Tribal +6 (jetzt 8), Full-on +4 (jetzt 8), Psychill 0 von 2 (beide raus). Jetzt 104 Tracks in 14 Subgenres.
 
 **Entschieden**
 - **Bestenliste bleibt** wie sie ist (Philipp). Streak/Multiplikator vorerst nicht angefasst.
 
 **Offen**
-- **8 neue Psychill-Kandidaten** im Hörcheck (Bluetech, Kaya Project, Desert Dwellers, Entheogenic, Kalya Scintilla, Androcell). Bei Psychill sagt die Beat-Messung wenig – sie sucht nur die rhythmischste Stelle.
-- **Dritter Hörcheck** (8 Psychill-Kandidaten): 7 bleiben (2 mit Start ab Sekunde 18), 1 raus. Psychill jetzt 10 Tracks. **Psytrance: 111 Tracks, jedes Subgenre hat mindestens 6** – Hörcheck abgeschlossen.
-- **Steckbriefe freigegeben** (Philipp, 28.11.), ebenso Hör-Merkmale, Tipps, Verwechslungspaare und 15 Wissensfragen.
-- **Level-Modus für Psytrance eingebaut** (wie DnB und Techno): 6 Level, Psytrance/Psychedelic/Raw Trance/Hypnotic Psy raus → 14 Subgenres, 111 Tracks mit geprüften Startsekunden. Hör-Merkmal, Tipp und Verwechslungspaare für alle (DE/EN), 15 Wissensfragen (ab Level 4, Nitzhonot/Offbeat ab Level 5). Startbildschirm: „14 Subgenres“. Die Datentests prüfen jetzt alle drei Spiele.
-- Steckbrief-Antworten der zwei Prüfer.
+- Steckbrief-Antworten der zwei Prüfer (werden nachträglich eingearbeitet).
 
 ## 26.11.2026 – Level-Plan für Psytrance
 
