@@ -133,6 +133,7 @@ describe('genre data', () => {
   it('has the expected number of subgenres per game', () => {
     // DnB: 8 from the old version + Intelligent, Darkstep, Techstep, Drumfunk (Phase 3)
     // Techno: 18 − Cybergrind − Breakcore + Hard Techno (level mode, 17.11.2026)
-    expect(FAMILIES.map((f) => Object.keys(f.subgenres).length)).toEqual([12, 17, 18])
+    // Psytrance: 18 − Psytrance, Psychedelic, Raw Trance, Hypnotic Psy (level mode, 28.11.2026)
+    expect(FAMILIES.map((f) => Object.keys(f.subgenres).length)).toEqual([12, 17, 14])
   })
 })
