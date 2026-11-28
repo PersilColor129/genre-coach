@@ -9,12 +9,17 @@ Was wann passiert ist – nach Tagen, neueste oben. Details zu Plänen und Entsc
 ## 28.11.2026 – Hörcheck Psytrance
 
 **Gemacht**
+- **Psytrance-Level live** (PR #6).
+- Namenseingabe in der Bestenliste: Pfeil nach oben geht jetzt einen Buchstaben weiter (A → B), nach unten zurück – auf dem Bildschirm und mit den Pfeiltasten.
 - **Psytrance-Hörcheck ausgewertet** (127 Tracks): 89 passen, 5 neue Startzeiten, 33 raus (davon 3 „offen“ mit Notiz „zu viel Intro“). 19 der 30 Ersatz-Kandidaten bleiben. Jetzt 94 Tracks in 14 Subgenres.
 - Die Beat-Messung hat Intros mit Kick, aber ohne volles Schlagzeug, teils als „Beat“ gewertet – das Ohr bleibt nötig.
 
 - Beat-Messung verschärft: zählt nur, wenn auch Hi-Hats/Snare und eine Bassline zu hören sind (nicht nur die Kick). Erkennt 3 von 4 der „zu viel Intro“-Fälle, ohne gute Tracks zu verwerfen.
 - **12 neue Kandidaten** für die dünnen Subgenres: Tribal 6 (Juno Reactor, Hilight Tribe, Space Hypnose), Full-on 4 (Sonic Species, GMS), Psychill 2 (Kalya Scintilla, Shpongle). Insgesamt jetzt ca. 211 MB geladen.
 - **Zweiter Hörcheck** (12 Kandidaten): Tribal +6 (jetzt 8), Full-on +4 (jetzt 8), Psychill 0 von 2 (beide raus). Jetzt 104 Tracks in 14 Subgenres.
+
+**Entschieden**
+- **Bestenliste bleibt** wie sie ist (Philipp). Streak/Multiplikator vorerst nicht angefasst.
 
 **Offen**
 - **8 neue Psychill-Kandidaten** im Hörcheck (Bluetech, Kaya Project, Desert Dwellers, Entheogenic, Kalya Scintilla, Androcell). Bei Psychill sagt die Beat-Messung wenig – sie sucht nur die rhythmischste Stelle.

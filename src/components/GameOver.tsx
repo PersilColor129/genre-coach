@@ -126,8 +126,9 @@ function InitialsEntry({
         setSlot(Math.min(2, slot + 1))
       } else if (e.key === 'ArrowLeft' || e.key === 'Backspace') setSlot(Math.max(0, slot - 1))
       else if (e.key === 'ArrowRight') setSlot(Math.min(2, slot + 1))
-      else if (e.key === 'ArrowUp') step(slot, -1)
-      else if (e.key === 'ArrowDown') step(slot, 1)
+      // Up goes forward in the alphabet (A → B), like an arcade name entry.
+      else if (e.key === 'ArrowUp') step(slot, 1)
+      else if (e.key === 'ArrowDown') step(slot, -1)
       else if (e.key === 'Enter') save()
       else return
       e.preventDefault()
@@ -143,13 +144,13 @@ function InitialsEntry({
       <div className="initials">
         {letters.map((l, i) => (
           <div key={i} className={`slot ${i === slot ? 'act' : ''}`}>
-            <button className="arr" aria-label={t.letterPrev} onClick={() => (setSlot(i), step(i, -1))}>
+            <button className="arr" aria-label={t.letterNext} onClick={() => (setSlot(i), step(i, 1))}>
               ▲
             </button>
             <div className="ch" tabIndex={0} onClick={() => setSlot(i)}>
               {l}
             </div>
-            <button className="arr" aria-label={t.letterNext} onClick={() => (setSlot(i), step(i, 1))}>
+            <button className="arr" aria-label={t.letterPrev} onClick={() => (setSlot(i), step(i, -1))}>
               ▼
             </button>
           </div>
