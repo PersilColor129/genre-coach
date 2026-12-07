@@ -6,6 +6,21 @@ Was wann passiert ist – nach Tagen, neueste oben. Details zu Plänen und Entsc
 
 ---
 
+## 07.12.2026 – Feedback Psytrance-Steckbriefe
+
+**Gemacht**
+- Antworten von Prüfer B eingearbeitet (14 von 14 bewertet, 11 „stimmt“):
+  - **Forest Psy:** Tempo 145–155 BPM statt 150–160 (Steckbrief, Spielbeschreibung, Erklärung der Wissensfrage).
+  - **Psycore:** Tempo meist 190–250 BPM statt 170–250; darüber wird es sehr experimentell (Extratone-Psycore).
+  - **Dark Psy:** Fungus Funk ist eher „Twilight“ zwischen Forest und Night Full-on → als Schlüsselname gestrichen, seine 3 Tracks aus Dark Psy entfernt. Dark Psy hat jetzt 6 Tracks.
+
+- **4 Dark-Psy-Kandidaten** als Ersatz in den Hörcheck gestellt (KinDzaDza ×2, Sychotria, Kaza & Asylom), mit der strengen Beat-Messung ausgewählt.
+
+- Hörcheck der 4 Dark-Psy-Kandidaten: alle 4 passen → Dark Psy 10 Tracks, Psytrance insgesamt 112.
+
+**Offen**
+- Antworten von Prüfer A.
+
 ## 28.11.2026 – Psytrance-Level live
 
 **Gemacht**
@@ -23,7 +38,7 @@ Was wann passiert ist – nach Tagen, neueste oben. Details zu Plänen und Entsc
 - **Bestenliste bleibt** wie sie ist (Philipp). Streak/Multiplikator vorerst nicht angefasst.
 
 **Offen**
-- Steckbrief-Antworten der zwei Prüfer (werden nachträglich eingearbeitet).
+- Steckbrief-Antworten der zwei Prüfer (werden nachträglich eingearbeitet). → B am 07.12. eingearbeitet.
 
 ## 26.11.2026 – Level-Plan für Psytrance
 

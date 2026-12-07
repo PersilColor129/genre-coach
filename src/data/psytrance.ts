@@ -213,19 +213,20 @@ export const psytrance: GenreFamily = {
         { appleId: 1698686339, artist: "Kaza & Asylom", title: "No Time to Die", previewPath: "AudioPreview116/v4/74/b6/90/74b69096-881c-be70-1128-2498bac607fb/mzaf_8577710850103982181.plus.aac.p.m4a", start: 8 },
         { appleId: 717339785, artist: "Sychotria & Fungoloyds", title: "Alien Fashion", previewPath: "AudioPreview62/v4/4d/fb/b3/4dfbb389-f028-1454-dd47-bc9fed8c6021/mzaf_6894731832620368867.plus.aac.p.m4a", start: 8 },
         { appleId: 1513453751, artist: "Blisargon & Demogorgon", title: "Space Invaders", previewPath: "AudioPreview113/v4/00/0c/94/000c948f-fb49-d5d6-8794-d41d619e304f/mzaf_13443790918197259953.plus.aac.p.m4a", start: 8 },
-        { appleId: 1271838317, artist: "Fungus Funk & Virtual Light", title: "Glam Goblin", previewPath: "AudioPreview125/v4/e2/37/ea/e237eaa6-5ef1-861b-02d9-9605713c31c1/mzaf_4964934672493472696.plus.aac.p.m4a", start: 13 },
-        { appleId: 1729656960, artist: "Fungus Funk", title: "Protomolecule", previewPath: "AudioPreview116/v4/6e/c7/9a/6ec79a8d-0501-807b-1e19-2be5b5831440/mzaf_17316922597488119656.plus.aac.p.m4a", start: 11 },
         { appleId: 1667148512, artist: "Blisargon Demogorgon", title: "Deceptive History", previewPath: "AudioPreview123/v4/7c/85/2a/7c852a92-38ba-497c-3ad0-4e0d0869644f/mzaf_8516675885046444788.plus.aac.p.m4a", start: 8 },
         { appleId: 1094230416, artist: "KinDzaDza", title: "Keep Going", previewPath: "AudioPreview125/v4/bb/8e/74/bb8e74ea-f5ad-a068-daa6-dc33ee539491/mzaf_13824411685228445397.plus.aac.p.m4a", start: 8 },
-        { appleId: 1499756364, artist: "Fungus Funk & Assioma", title: "Fractal Funk", previewPath: "AudioPreview125/v4/bb/b8/08/bbb80875-9d6f-d3c0-0515-52de4e788ff4/mzaf_10534798409195769017.plus.aac.p.m4a", start: 8 },
         { appleId: 1685616556, artist: "Sychotria", title: "Tamil Mushroom", previewPath: "AudioPreview116/v4/61/86/6d/61866d09-bca3-3134-addd-f364facd7e48/mzaf_12762977295048207376.plus.aac.p.m4a", start: 14 },
+        { appleId: 1457049682, artist: "KinDzaDza & Daash", title: "Kefal Ebannaya", previewPath: "AudioPreview125/v4/dc/cb/f0/dccbf031-0c1c-b9c0-4b9d-453559910352/mzaf_17057581927577688165.plus.aac.p.m4a", start: 1 },
+        { appleId: 1137096407, artist: "Sychotria", title: "Kanak Danse", previewPath: "AudioPreview125/v4/c9/32/e1/c932e12e-a5ee-b27f-0c46-b82cdf173bc0/mzaf_14960829796899085700.plus.aac.p.m4a", start: 17 },
+        { appleId: 1615794076, artist: "Kaza & Asylom", title: "Cujareno", previewPath: "AudioPreview126/v4/76/4f/5b/764f5b7c-dd9f-69ff-afbc-386171f98b2b/mzaf_18290332351672490256.plus.aac.p.m4a", start: 8 },
+        { appleId: 1094230414, artist: "KinDzaDza", title: "M Fusion", previewPath: "AudioPreview125/v4/cf/7d/57/cf7d576a-e7f1-3717-f943-d7f079c53d47/mzaf_5547019282321270486.plus.aac.p.m4a", start: 6 },
       ],
     },
     forest: {
       name: { de: "Forest Psy", en: "Forest Psy" },
       desc: {
-        de: "Ähnlich wie Dark Psy, aber weniger robotisch: Naturgeräusche und unheimliche Wald-Atmosphäre, schneller (150–160 BPM) und geradlinig arrangiert, mit wenigen Breakdowns.",
-        en: "Similar to dark psy but less robotic: nature sounds and an eerie forest atmosphere, faster (150–160 BPM) and arranged straightforwardly, with few breakdowns.",
+        de: "Ähnlich wie Dark Psy, aber weniger robotisch: Naturgeräusche und unheimliche Wald-Atmosphäre, etwa 145–155 BPM und geradlinig arrangiert, mit wenigen Breakdowns.",
+        en: "Similar to dark psy but less robotic: nature sounds and an eerie forest atmosphere, around 145–155 BPM and arranged straightforwardly, with few breakdowns.",
       },
       trait: { de: "Düster, mit Tier- und Naturgeräuschen", en: "Dark, with animal and nature sounds" },
       tip: {
@@ -269,8 +270,8 @@ export const psytrance: GenreFamily = {
     psycore: {
       name: { de: "Psycore", en: "Psycore" },
       desc: {
-        de: "Der Hardcore des Psytrance, 170–250 BPM: brutal, intensiv und aggressiv, mit glitchigen Effekten. Der Groove ist oft kaum noch herauszuhören.",
-        en: "The hardcore of psytrance, 170–250 BPM: brutal, intense and aggressive, with glitchy effects. The groove is often barely audible.",
+        de: "Der Hardcore des Psytrance, meist 190–250 BPM: brutal, intensiv und aggressiv, mit glitchigen Effekten. Der Groove ist oft kaum noch herauszuhören.",
+        en: "The hardcore of psytrance, mostly 190–250 BPM: brutal, intense and aggressive, with glitchy effects. The groove is often barely audible.",
       },
       trait: { de: "Brutal schnell und chaotisch, fast Lärm", en: "Brutally fast and chaotic, almost noise" },
       tip: {
@@ -429,8 +430,8 @@ export const psytrance: GenreFamily = {
         { de: "Ein viel langsameres Tempo", en: "A much slower tempo" },
       ],
       explain: {
-        de: "Forest Psy ist ein Ableger des Dark Psy: genauso düster, aber organischer, mit Tier- und Waldgeräuschen. Langsamer ist Forest nicht – eher etwas schneller.",
-        en: "Forest psy is an offshoot of dark psy: just as dark, but more organic, with animal and forest sounds. Forest isn't slower – if anything, a bit faster.",
+        de: "Forest Psy ist ein Ableger des Dark Psy: genauso düster, aber organischer, mit Tier- und Waldgeräuschen. Das Tempo ist ähnlich (etwa 145–155 BPM).",
+        en: "Forest psy is an offshoot of dark psy: just as dark, but more organic, with animal and forest sounds. The tempo is similar (around 145–155 BPM).",
       },
     },
     {
@@ -501,8 +502,8 @@ export const psytrance: GenreFamily = {
         { de: "Schwebende Flächen zum Entspannen", en: "Floating pads for chilling out" },
       ],
       explain: {
-        de: "Psycore ist der „Hardcore“ des Psytrance, oft weit über 170 BPM – der Groove ist kaum noch zu hören. Schwebende Flächen zum Entspannen gehören zu Psychill.",
-        en: "Psycore is the \"hardcore\" of psytrance, often well above 170 BPM – you can barely hear the groove. Floating pads for chilling out belong to psychill.",
+        de: "Psycore ist der „Hardcore“ des Psytrance, meist 190–250 BPM – der Groove ist kaum noch zu hören. Schwebende Flächen zum Entspannen gehören zu Psychill.",
+        en: "Psycore is the \"hardcore\" of psytrance, mostly 190–250 BPM – you can barely hear the groove. Floating pads for chilling out belong to psychill.",
       },
     },
     {
