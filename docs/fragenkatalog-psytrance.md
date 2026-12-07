@@ -74,7 +74,8 @@ Die Steckbriefe stehen in dieser Level-Reihenfolge. Die Beschreibung im Spiel (`
 - **Bass:** schnell rollend, kalt
 - **Sounds:** Laser, Alien-Geräusche, viele künstliche Effekte, sehr robotisch, oft gruselige Sprach-Samples
 - **Herkunft:** ab Anfang der 2000er, vor allem in Deutschland und Russland
-- **Schlüsselnamen:** Fungus Funk, Sychotria, Blisargon & Demogorgon, Kaza
+- **Schlüsselnamen:** KinDzaDza, Sychotria, Blisargon & Demogorgon, Kaza
+- **Hinweis (Prüfer B, 07.12.2026):** Fungus Funk liegt eher zwischen Forest Psy und Night Full-on („Twilight“), nicht im Dark Psy.
 - **Verwechslungsgefahr:** Forest Psy (auch dunkel, aber organischer mit Naturgeräuschen), Night Full-on (auch düster, aber melodischer), Psycore (noch schneller und brutaler)
 - **Erkennungstipp:** Kalt und robotisch wie ein Horrorfilm im Weltall → Dark Psy.
 
@@ -126,7 +127,7 @@ Die Steckbriefe stehen in dieser Level-Reihenfolge. Die Beschreibung im Spiel (`
 - [x] fachlich geprüft
 
 - **Kurzprofil:** düster, organisch, unheimlich
-- **Rhythmus:** ca. 150–160 BPM *(prüfen)*
+- **Rhythmus:** ca. 145–155 BPM (korrigiert nach Prüfer B, 07.12.2026)
 - **Bass:** schnell, gleichmäßig rollend
 - **Sounds:** Naturgeräusche (Tiere, Wald, Wasser), unheimliche Wald-Atmosphäre, weniger robotisch als Dark Psy; geradlinig, wenige Breakdowns
 - **Herkunft:** Ableger des Dark Psy
@@ -166,7 +167,7 @@ Die Steckbriefe stehen in dieser Level-Reihenfolge. Die Beschreibung im Spiel (`
 - [x] fachlich geprüft
 
 - **Kurzprofil:** brutal, chaotisch, aggressiv
-- **Rhythmus:** ca. 170–250 BPM
+- **Rhythmus:** ca. 190–250 BPM; darüber wird es sehr experimentell (z. B. Extratone-Psycore) (korrigiert nach Prüfer B, 07.12.2026)
 - **Bass:** extrem schnell, verzerrt
 - **Sounds:** glitchige Effekte, harte Brüche, aggressive Samples; der Groove ist oft kaum noch zu hören
 - **Herkunft:** 2000er, der „Hardcore“ des Psytrance *(prüfen)*
@@ -273,7 +274,7 @@ Wie bei DnB und Techno: 2 Antworten, die erste ist richtig (im Spiel gemischt), 
    *Erklärung:* Dark Psy ist dunkel und gruselig, mit vielen künstlichen Effekten; viele Produzenten kommen aus Deutschland und Russland. Fröhliche Melodien gehören zu Full-on.
 5. [x] **Was unterscheidet Forest Psy von Dark Psy?**
    ✓ Naturgeräusche statt robotischer Sounds · ✗ Ein viel langsameres Tempo
-   *Erklärung:* Forest Psy ist ein Ableger des Dark Psy: genauso düster, aber organischer, mit Tier- und Waldgeräuschen. Langsamer ist Forest nicht – eher etwas schneller.
+   *Erklärung:* Forest Psy ist ein Ableger des Dark Psy: genauso düster, aber organischer, mit Tier- und Waldgeräuschen. Das Tempo ist ähnlich (etwa 145–155 BPM).
 6. [x] **Was ist typisch für Progressive Psy?**
    ✓ Ein tiefer, fließender Groove, der sich lange entwickelt · ✗ Extrem schnelle, glitchige Sounds
    *Erklärung:* Progressive Psy setzt auf Groove und Flow statt auf große Drops, bei etwa 130–140 BPM. Extrem schnelle, glitchige Sounds sind typisch für Hi-Tech.
@@ -291,7 +292,7 @@ Wie bei DnB und Techno: 2 Antworten, die erste ist richtig (im Spiel gemischt), 
     *Erklärung:* Tribal wurde von Juno Reactor geprägt: Bass in Dreiergruppen, ethnische Trommeln und Gesänge. Der Bass, der über Oktaven springt, ist typisch für Full-on.
 11. [x] **Was ist typisch für Psycore?**
     ✓ Brutal schnell und chaotisch, mit glitchigen Effekten · ✗ Schwebende Flächen zum Entspannen
-    *Erklärung:* Psycore ist der „Hardcore“ des Psytrance, oft weit über 170 BPM – der Groove ist kaum noch zu hören. Schwebende Flächen zum Entspannen gehören zu Psychill.
+    *Erklärung:* Psycore ist der „Hardcore“ des Psytrance, meist 190–250 BPM – der Groove ist kaum noch zu hören. Schwebende Flächen zum Entspannen gehören zu Psychill.
 12. [x] **Was ist typisch für Suomi?**
     ✓ Ein schräger Mix aus Gitarren-, Orgel- und Quatsch-Samples · ✗ Kalte, robotische Effekte
     *Erklärung:* Suomi (Suomisaundi, „finnischer Sound“) entstand Mitte der 1990er in Finnland: experimentell, melodisch und oft humorvoll. Kalte, robotische Effekte sind typisch für Dark Psy.
