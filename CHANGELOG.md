@@ -5,6 +5,11 @@ Was wann passiert ist – nach Tagen, neueste oben. Details zu Plänen und Entsc
 **Branches:** `main` = live (genre-coach.vercel.app) · `phase-3-6-levels-5-questions` = aktuelle Testversion (6 Level, Runden mit 5 Fragen) · `phase-3-levels-test` = vorherige Testversion mit Level-Auswahl (zum Vergleich) – beide als Vercel-Vorschau
 
 ---
+## 10.12.2026 – Analytics integriert
+
+**Gemacht**
+- Analytics via Vercel eingebaut
+
 
 ## 07.12.2026 – Feedback Psytrance-Steckbriefe
 
